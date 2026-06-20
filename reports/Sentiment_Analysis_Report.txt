@@ -1,0 +1,28 @@
+SENTIMENT ANALYSIS REPORT
+
+Project Title: Movie Review Sentiment Analysis
+
+Objective:
+To analyze movie reviews and classify them as Positive or Negative using Natural Language Processing (NLP).
+
+Tools Used:
+
+* Python
+* Pandas
+* TextBlob
+* Matplotlib
+
+Process:
+
+1. Loaded movie review data from a CSV file.
+2. Calculated sentiment polarity using TextBlob.
+3. Classified reviews as Positive or Negative.
+4. Visualized sentiment distribution using a bar chart.
+
+Results:
+
+* Positive Reviews: 6
+* Negative Reviews: 4
+
+Conclusion:
+The sentiment analysis successfully identified positive and negative opinions from movie reviews. The visualization clearly shows the distribution of sentiments and demonstrates the use of NLP techniques for text analysis.
